@@ -1,5 +1,4 @@
-# Versions
-## Current
+# Current
 
 for >= v0.11:
 
@@ -11,7 +10,7 @@ v0.x.y.z
 **Backward compatible mean**: program may start with old keys and will accept same connections as previous version.
 Now backward compatible doesn't mean any format of certificate storage, folder structure inside folders, dedicated for program by keys or default (now - certificates folder), log formats, count or external requests, extend accepted connections (accept connections, which didn't accept with previous version) and so on.
 
-## OLD:
+# OLD:
 for <= v0.10.2:
 
 v0.x.y
