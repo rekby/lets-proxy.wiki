@@ -7,7 +7,7 @@ v0.x.y.z
 * when add new feauture, backward compatible: y++, z = 0
 * when make any backward incompatible changes: x++, y = 0, z = 0
 
-**Backward compatible mean**: program may start with old command and will accept same connections as previous version.
+**Backward compatible mean**: program may start with old command and will accept as least same connections as previous version.
 Now backward compatible doesn't mean any format of certificate storage, folder structure inside folders, dedicated for program by keys or default (now - certificates folder), log formats, count or external requests, extend accepted connections (accept connections, which didn't accept with previous version) and so on.
 
 # OLD:
