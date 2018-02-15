@@ -9,10 +9,10 @@ Add to global httpd.conf lines:
 
 Add to every server:
 
-    location / {
-        proxy_pass       http://localhost:8000;
-        proxy_set_header Host      $host;
-        proxy_set_header X-Real-IP $remote_addr;
+    location ^~ /.well-known/acme-challenge/ {
+      proxy_pass       http://127.0.0.1:4443;
+      proxy_set_header Host      $host;
+      proxy_set_header X-Real-IP $remote_addr;
     }
 
 # IIS 7.0 and higher
