@@ -18,6 +18,26 @@ Add to every server:
 # IIS 7.0 and higher
 Install: [Application Request Routing](https://docs.microsoft.com/en-us/iis/extensions/url-rewrite-module/reverse-proxy-with-url-rewrite-v2-and-application-request-routing) and [URL Rewrite](https://www.iis.net/downloads/microsoft/url-rewrite) modules.
 
+## web.config
+
+    <configuration>
+    <!-- ... -->
+    <system.webServer>
+        <!-- ... -->
+        <rewrite>
+            <rules>
+                <rule name="lets encrypt http-01 validation" patternSyntax="Wildcard" stopProcessing="true">
+                    <match url=".well-known/acme-challenge/*" />
+                    <action type="Rewrite" url="http://127.0.0.1:4443{REQUEST_URI}" appendQueryString="false" />
+                </rule>
+            </rules>
+        </rewrite>
+        <!-- ... -->
+    </system.webServer>
+    <!-- ... -->
+    </configuration>
+
+
 ## English
 In IIS management console:
 1. Enter in Application Request Routing Cache
