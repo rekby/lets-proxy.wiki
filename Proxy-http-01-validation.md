@@ -1,3 +1,9 @@
+In the solutions base server (apache, nginx and etc) have to:
+1. listen port 80 for handle usual traffic (from internet and from local lets-proxy).
+2. Proxy requests /.well-known/acme-challenge/ to lets-proxy: http://127.0.0.1:4443/.well-known/acme-challenge/
+3. Free port 443 (lets-proxy will listen port 443).
+
+
 # Apache
 
 Add to global httpd.conf lines:
